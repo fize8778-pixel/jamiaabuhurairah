@@ -160,7 +160,7 @@ ${hreflang_tags}
     <div class="top-bar">
         <div class="container">
             <span class="affiliation">${v('affiliation', l)}</span>
-            <div style="display: flex; gap: 1.5rem; align-items: center;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; align-items: center;">
                 <span>${v('phone_lbl', l)} <span dir="ltr">${v('phone', l)}</span></span>
                 <span>${v('email_lbl', l)} ${v('email', l)}</span>
                 ${getLangSwitcher(l, pages.find(p => p.id === page_id).file)}

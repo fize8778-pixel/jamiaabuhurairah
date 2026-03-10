@@ -162,7 +162,7 @@ def get_header(page_id, page_title_key, l):
     <div class="top-bar">
         <div class="container">
             <span class="affiliation">{v('affiliation', l)}</span>
-            <div style="display: flex; gap: 1.5rem; align-items: center;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; align-items: center;">
                 <span>{v('phone_lbl', l)} <span dir="ltr">{v('phone', l)}</span></span>
                 <span>{v('email_lbl', l)} {v('email', l)}</span>
                 {get_lang_switcher(l, pages[next(i for i,p in enumerate(pages) if p['id'] == page_id)]['file'])}
